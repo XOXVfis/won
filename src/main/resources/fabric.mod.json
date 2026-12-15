@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "az",
+  "version": "${version}",
+  "name": "AZ Drewno",
+  "description": "Bot na anarchia.gg: sciania drzew w zaznaczonym obszarze, sadzenie, odkladanie do skrzynki. GUI: /az gui",
+  "authors": ["ty"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.az.farm.AzMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
